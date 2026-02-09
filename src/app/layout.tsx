@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   title: "Jinete - College Ride Sharing",
   description:
     "Secure, verified, and affordable ride-sharing for college students. Join the community today!",
+  icons: {
+    icon: "/jinetelogo.jpg",
+  },
 };
 
 export default function RootLayout({
